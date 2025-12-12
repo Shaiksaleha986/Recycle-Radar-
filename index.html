@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RecycleRadar – Find Nearby Recycling Centers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Leaflet -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>♻ RecycleRadar</h1>
+    <p>Find recycling centers near you and dispose responsibly</p>
+</header>
+
+<div class="top-controls">
+    <input id="q" type="text" placeholder="Search by name or city...">
+
+    <select id="filter">
+        <option value="all">All Materials</option>
+        <option value="Plastic">Plastic</option>
+        <option value="Glass">Glass</option>
+        <option value="Paper">Paper</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Metal">Metal</option>
+    </select>
+
+    <button id="locateBtn" class="btn">📍 Locate Me</button>
+    <button id="addMock" class="btn">➕ Add Center</button>
+</div>
+
+<div class="container">
+    <aside id="list" class="side-list"></aside>
+    <div id="map"></div>
+</div>
+
+<footer class="footer">
+    © 2025 RecycleRadar – Promoting Sustainable Living
+</footer>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
